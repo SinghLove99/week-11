@@ -1,0 +1,59 @@
+body {font-family:sans-seif;background-color:#f0f0f0;}
+h1 {colour:blue;text-align:center}
+p {font-size:18px;line-height:1.6}
+/* Target the parent container of the buttons */
+.nav-menu {
+  display: flex;                /* Enables Flexbox */
+  flex-direction: row;         /* Aligns items horizontally (default) */
+  justify-content: space-evenly; /* Equal space between items and edges */
+  align-items: center;         /* Vertically centers items in the bar */
+  list-style: none;            /* Removes bullet points if using <ul> */
+  padding: 0;                  /* Removes default browser padding */
+  margin: 0;
+  width: 100%;                 /* Ensures the menu spans the full width */
+}
+
+/* Optional: Styling the individual items */
+.nav-item {
+  padding: 10px 20px;
+}
+.content-wrapper {
+  display: flex;          /* Activates Flexbox layout */
+  flex-direction: row;   /* Ensures children stay in a horizontal line */
+  gap: 20px;             /* Sets a uniform 20px gap between all cards */
+  padding: 20px;         /* Optional: padding inside the wrapper */
+  
+  /* Allows cards to wrap to the next line if the screen is too narrow */
+  flex-wrap: wrap;       
+  
+  /* Centers the cards horizontally within the wrapper */
+  justify-content: center; 
+}
+
+.card {
+  /* This ensures cards grow/shrink but start at a base width */
+  flex: 1 1 300px;       
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+}
+img {
+  /* Prevents the image from exceeding the width of its container */
+  max-width: 100%;
+  
+  /* Maintains the correct proportions as the width scales */
+  height: auto;
+  
+  /* Optional: Ensures images behave like block elements to avoid 
+     strange bottom-margin gaps in some layouts */
+  display: block;
+}
+body.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+
+body.dark-mode a {
+  color: #90cdf4;
+}
+.dark-mode
